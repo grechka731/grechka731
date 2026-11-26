@@ -17,4 +17,4 @@ Arch Linux, Hyprland, Neovim, xmake, Qt
 
 <br>
 
-<img src="https://media.giphy.com/media/3o6YggHXuInqDf39kc/giphy.gif" width="320" />
+<img width="480" height="480" alt="better call saul GIF by Stan" src="https://github.com/user-attachments/assets/a8cec68b-2e8a-4f7e-bb29-b8329d21a261" />
