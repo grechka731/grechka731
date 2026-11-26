@@ -4,13 +4,13 @@ systems programming, low-level stuff, hardware hacking.
 i prefer building tools from scratch rather than using bloated abstractions.
 
 **focus**
-* C / C++ / Rust / GLSL
+* C / C++ / Rust / zig
 * game engines & graphics
 * embedded & RF (M5Stack, CC1101, NRF24L01, SPI)
 * 3D printing & CAD (Creality K1C, Blender)
 
 **environment**
-Arch Linux, Hyprland, Neovim, xmake, Qt
+Arch Linux, Hyprland, Neovim, xmake, cmake, Qt
 
 **links**
 * web: [guns.lol/bygrechka](http://guns.lol/bygrechka)
